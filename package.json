@@ -1,0 +1,23 @@
+{
+  "name": "render-drill",
+  "version": "0.1.0",
+  "description": "Local contract tests for render jobs with lost HTTP acknowledgements",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./lib/contract.js",
+  "bin": {
+    "render-drill": "./bin/render-drill.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "examples/"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node bin/render-drill.js",
+    "test": "node --test"
+  }
+}
